@@ -54,7 +54,7 @@ export default function LandingPage() {
       ]}
       enableKpiAnimation={true}
       buttons={[{ text: "Shop New Arrivals", href: "#new-arrivals" }]}
-      imageSrc="http://img.b2bpic.net/free-photo/beautiful-girl-stylish-white-suit-sits-white-cube-gallery_8353-10744.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/beautiful-girl-stylish-white-suit-sits-white-cube-gallery_8353-10744.jpg?_wi=1"
       imageAlt="High fashion editorial lookbook"
       mediaAnimation="slide-up"
       avatars={[
@@ -183,7 +183,7 @@ export default function LandingPage() {
         name: "message",        placeholder: "Your message",        rows: 4,
         required: true,
       }}
-      imageSrc="http://img.b2bpic.net/free-photo/beautiful-girl-stylish-white-suit-sits-white-cube-gallery_8353-10744.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/beautiful-girl-stylish-white-suit-sits-white-cube-gallery_8353-10744.jpg?_wi=2"
     />
   </div>
 
